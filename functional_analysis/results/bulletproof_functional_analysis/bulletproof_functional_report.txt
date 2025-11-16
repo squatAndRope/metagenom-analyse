@@ -1,0 +1,74 @@
+================================================================
+BULLETPROOF FUNCTIONAL ANALYSIS REPORT
+================================================================
+Generated: 2025-07-22 21:16:26 
+================================================================
+
+1. DIFFERENTIAL ABUNDANCE METHODS
+----------------------------------------------------------------
+ALDEx2_Fixed             :    0/7480 significant (0.0%)
+ALDEx2_Improved          :    0/7480 significant (0.0%)
+CLR_Wilcoxon             : 2042/7480 significant (27.3%)
+DESeq2_Improved          : 3531/7480 significant (47.2%)
+DESeq2                   : 1296/7480 significant (17.3%)
+Log_ttest                : 1387/7480 significant (18.5%)
+Manual_ALDEx2_Style      : 1296/7480 significant (17.3%)
+Relative_MannWhitney     : 1700/7480 significant (22.7%)
+
+2. CONSENSUS ANALYSIS
+----------------------------------------------------------------
+High-confidence taxa: 890 
+Taxa detected by 1 methods: 2308
+Taxa detected by 2 methods: 811
+Taxa detected by 3 methods: 542
+Taxa detected by 4 methods: 293
+Taxa detected by 5 methods: 816
+Taxa detected by 6 methods: 74
+
+3. FUNCTIONAL ANALYSIS
+----------------------------------------------------------------
+Significant taxa with functional predictions: 1027 / 38182 ( 2.7 %)
+
+Top functional roles:
+  SCFA_production               : 225 taxa
+  Potential_pathogen            : 184 taxa
+  Lactic_acid_production        : 178 taxa
+  Facultative_pathogen          : 140 taxa
+  Plant_polysaccharide_degradation: 120 taxa
+  Oligosaccharide_utilization   : 76 taxa
+  Polysaccharide_degradation    : 62 taxa
+  Butyrate_production           : 30 taxa
+  Acetate_production            : 6 taxa
+  Protein_fermentation          : 5 taxa
+
+Health associations:
+  Beneficial          : 698 taxa
+  Neutral             : 5 taxa
+  Potentially_harmful : 324 taxa
+  Unknown             : 37155 taxa
+
+4. OUTPUT FILES
+----------------------------------------------------------------
+• all_effect_sizes.csv 
+• bulletproof_functional_report.txt 
+• consensus_summary.csv 
+• detailed_consensus.csv 
+• dysbiosis_analysis.csv 
+• effect_size_summary.csv 
+• functional_predictions.csv 
+• functional_role_summary.csv 
+• genus_by_method.csv 
+• health_association_summary.csv 
+• phylum_by_method.csv 
+
+5. RECOMMENDATIONS
+----------------------------------------------------------------
+• Focus on high-confidence taxa for biological interpretation
+• Validate functional predictions with experimental data
+• Consider effect sizes alongside statistical significance
+• Use consensus results for robust biological conclusions
+• Investigate dysbiosis patterns in context of study design
+
+================================================================
+Analysis completed successfully!
+================================================================

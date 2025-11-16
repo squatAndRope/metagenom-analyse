@@ -1,0 +1,2 @@
+"Timestamp","R_Version","Platform","DESeq2_Success","ALDEx2_Success"
+2025-07-10 21:18:14,"R version 4.1.1 (2021-08-10)","x86_64-apple-darwin17.0",TRUE,FALSE

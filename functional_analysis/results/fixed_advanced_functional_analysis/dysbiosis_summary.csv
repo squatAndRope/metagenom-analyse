@@ -1,0 +1,16 @@
+"method","Health_Association","count","mean_log2FC","median_log2FC"
+"CLR_Wilcoxon","Beneficial",40,-0.336833055512422,-0.338992058918853
+"CLR_Wilcoxon","Potentially_harmful",7,-0.313592018843193,-0.247551914646478
+"DESeq2","Beneficial",20,-0.0494570992732757,-0.156187868504045
+"DESeq2","Potentially_harmful",4,-0.250739150555327,-0.156187868504045
+"DESeq2_Improved","Beneficial",68,-0.447268034746883,-0.425209211217472
+"DESeq2_Improved","Neutral",2,-0.361106647114908,-0.361106647114908
+"DESeq2_Improved","Potentially_harmful",7,-0.486106647114908,-0.444439980448241
+"Log_ttest","Beneficial",31,0.433105872622002,0.439102564102564
+"Log_ttest","Neutral",1,0.346153846153846,0.346153846153846
+"Log_ttest","Potentially_harmful",1,-0.378205128205128,-0.378205128205128
+"Manual_ALDEx2_Style","Beneficial",20,-0.0781291535688633,-0.229426282564132
+"Manual_ALDEx2_Style","Potentially_harmful",4,-0.383284629263426,-0.283023003656744
+"Relative_MannWhitney","Beneficial",24,0.614759544653404,-0.314517718380005
+"Relative_MannWhitney","Neutral",1,19.4357763754581,19.4357763754581
+"Relative_MannWhitney","Potentially_harmful",7,-0.886757691223741,-0.455091271591934

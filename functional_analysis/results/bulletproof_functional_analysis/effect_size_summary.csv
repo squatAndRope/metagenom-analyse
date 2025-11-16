@@ -1,0 +1,7 @@
+"method","n_significant","mean_abs_effect"
+"CLR_Wilcoxon",2042,0.370784181442543
+"DESeq2_Improved",1296,0.295527703373394
+"DESeq2",3531,0.447564937612262
+"Log_ttest",1387,0.427164790268611
+"Manual_ALDEx2_Style",1296,0.467740092301584
+"Relative_MannWhitney",1700,1.40257002630345

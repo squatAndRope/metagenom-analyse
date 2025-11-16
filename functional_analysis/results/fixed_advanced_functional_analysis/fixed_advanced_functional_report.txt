@@ -1,0 +1,59 @@
+=================================================================
+FIXED ADVANCED MICROBIOME FUNCTIONAL ANALYSIS REPORT
+Generated on: 2025-07-22 21:21:17 
+=================================================================
+
+FUNCTIONAL PREDICTION SUMMARY
+-----------------------------------------------------------------
+Total taxa analyzed: 7480 
+Taxa with functional predictions: 174 ( 2.3 %)
+
+METHOD SUMMARY
+-----------------------------------------------------------------
+ALDEx2_Fixed             :    0/7480 significant (0.0%)
+ALDEx2_Improved          :    0/7480 significant (0.0%)
+CLR_Wilcoxon             : 2042/7480 significant (27.3%)
+DESeq2_Improved          : 3531/7480 significant (47.2%)
+DESeq2                   : 1296/7480 significant (17.3%)
+Log_ttest                : 1387/7480 significant (18.5%)
+Manual_ALDEx2_Style      : 1296/7480 significant (17.3%)
+Relative_MannWhitney     : 1700/7480 significant (22.7%)
+
+FUNCTIONAL CATEGORIES REPRESENTED
+-----------------------------------------------------------------
+Carbohydrate_metabolism : 21 taxa
+Cellulose_metabolism : 3 taxa
+Fiber_metabolism : 2 taxa
+Glycan_metabolism : 2 taxa
+Lipid_metabolism : 4 taxa
+Mixed_metabolism : 7 taxa
+Organic_acid_metabolism : 22 taxa
+Polysaccharide_metabolism : 47 taxa
+Protein_metabolism : 6 taxa
+SCFA_production : 52 taxa
+Starch_metabolism : 8 taxa
+
+FILES GENERATED
+-----------------------------------------------------------------
+• core_functional_profile.png 
+• core_functional_summary.csv 
+• core_taxa_functions.csv 
+• detailed_functional_predictions.csv 
+• direction_analysis.csv 
+• direction_analysis.png 
+• dysbiosis_analysis.png 
+• dysbiosis_summary.csv 
+• fixed_advanced_functional_report.txt 
+• health_association.csv 
+• health_association.png 
+• metabolic_enrichment.csv 
+• metabolic_enrichment.png 
+• pathway_enrichment.csv 
+
+RECOMMENDATIONS
+-----------------------------------------------------------------
+• Focus on core taxa identified across multiple methods
+• Examine dysbiosis patterns for health implications
+• Validate functional predictions with experimental data
+• Consider effect sizes alongside statistical significance
+• Use pathway enrichment results for mechanism studies
